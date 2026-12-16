@@ -21,25 +21,6 @@
 
 [下载安装包](https://github.com/ZincGluxx/drcom-rs/releases/latest) · [早期 C# 版](https://github.com/ZincGluxx/drcom-net-client)
 
-</td>
-</tr>
-<tr>
-<td align="center">
-<a href="https://github.com/ZincGluxx/JLU-Dela"><img src="https://raw.githubusercontent.com/ZincGluxx/JLU-Dela/main/app/docs/demos/calendar.png" width="100%" alt="JLU Dela 学习日历周视图"></a>
-</td>
-<td>
-
-**[JLU-Dela ↗](https://github.com/ZincGluxx/JLU-Dela)** · 本地学习工作台
-
-在周历里查看课程和作业，复习时可以边看课堂回放边记笔记。
-
-`macOS` `Windows`
-
-[查看学习流程演示](https://github.com/ZincGluxx/JLU-Dela/blob/main/app/docs/demos/study-flow.gif)
-
-</td>
-</tr>
-</table>
 
 ### 课余折腾
 
